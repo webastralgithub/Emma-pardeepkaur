@@ -1,0 +1,39 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wooninjas/ldcie-course-export",
+  "version": "5.0.10",
+  "title": "LearnDash Course DOCX Export",
+  "category": "wooninjas",
+  "icon": "editor-table",
+  "description": "Import/Export LearnDash Courses, Lessons and Topics in Word (DOCX) file format.",
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "courseId": {
+      "type": "number",
+      "default": 0
+    },
+    "roles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": []
+    },
+    "label": {
+      "type": "string",
+      "default": "Export Course (DOCX)"
+    },
+    "buttonClass": {
+      "type": "string",
+      "default": "ldcie-course-export-button"
+    }
+  },
+  "textdomain": "learndash-course-import-export",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-view.css",
+  "viewScript": "file:./view.js"
+}

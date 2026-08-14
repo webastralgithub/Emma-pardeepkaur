@@ -1,0 +1,36 @@
+.docx-image-para{
+    display: flex!important;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.docx-image-para .docx-import-img,
+ .docx-image-para .docx-import-img{
+    display: flex!important;
+    /* height: 310px!important; */
+    /* height: 275px!important; */
+    height: 262px!important;
+}
+
+ol.docx-ol, ul.docx-ul{
+    margin-top: 10px;
+    text-align: left !important;
+}
+.docx-ol .docx-li, .docx-ul .docx-li{
+    margin-top: 10px;
+    text-align: left !important;
+}
+.docx-ol .docx-import-img, .docx-ul .docx-import-img{
+    background: transparent;
+    border: 20px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    margin-top: 14px;
+}
+.a-mcqs-docx{
+    text-decoration: underline;
+    color: blue;
+}
+.wpProQuiz_AnswerMessage .docx-image-para, .wpProQuiz_AnswerMessage .mcqs-docx-import{
+    text-align: left !important;
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wooninjas/ld-quiz-docx-export",
+  "version": "5.0.10",
+  "title": "LearnDash Quiz DOCX Export",
+  "category": "wooninjas",
+  "icon": "editor-table",
+  "description": "Easily Import/Export LearnDash quizzes (with questions and answers) in Microsoft Word (DOCX) files format. LearnDash Advanced Quizzes questions are also supported.",
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "quizId": {
+      "type": "number",
+      "default": 0
+    },
+    "roles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": []
+    },
+    "label": {
+      "type": "string",
+      "default": "Export Quiz (DOCX)"
+    },
+    "buttonClass": {
+      "type": "string",
+      "default": "button button-primary ld-qie-docx-export-button"
+    }
+  },
+  "textdomain": "wn-ld-quiz-import-export",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-view.css",
+  "viewScript": "file:./view.js"
+}

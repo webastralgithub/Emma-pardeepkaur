@@ -1,0 +1,91 @@
+/*.h5p-container {
+  border: 0.1em dashed #ccc;
+}*/
+.h5p-content .h5p-question-content ul li .h5p-alternative-container {
+    border: 1px solid #ddd;
+    background-color: #fff !important;
+    box-shadow: unset;
+    padding: 10px 40px 6px 40px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .h5p-content .h5p-question-content ul li .h5p-alternative-container::before {
+    top: 26%;
+    left: 45px;
+  }
+  
+  .h5p-content .h5p-question-content ul li .h5p-alternative-container span.h5p-alternative-inner div {
+    font-size: 16px;
+    color: #5c5b5b;
+  }
+  .h5p-content .h5p-question-introduction {
+    margin: 0;
+    font-size: 16px;
+    color: #706f6f;
+	line-height: 24px;
+    padding-bottom: 20px;
+  }
+  
+  .h5p-question-feedback,.h5p-question-scorebar{
+    display: none !important;
+  }
+  
+  .h5p-actions{
+    display:none;
+  }
+
+
+  .h5p-answer-icon{
+    display:none;
+  }
+  
+  .h5p-multichoice .h5p-answer.h5p-wrong .h5p-alternative-container, .h5p-multichoice .h5p-answer.h5p-wrong:hover .h5p-alternative-container {
+    box-shadow: unset;
+    background-color: #e8f1f9 !important;
+    border: 1px solid #ddd;
+  }
+  
+  .h5p-blanks .h5p-wrong::after {
+    content: none;
+  }
+  
+  .h5p-blanks .h5p-wrong .h5p-text-input {
+    border: unset;
+    box-shadow: unset !important;
+    background: #e8f1f9 !important;
+	color: #4462AD !important;
+    text-decoration: unset;
+  }
+  
+  .h5p-multichoice .h5p-answer.h5p-correct .h5p-alternative-container, .h5p-multichoice .h5p-answer.h5p-correct:hover .h5p-alternative-container {
+    box-shadow: unset;
+    background-color: #e8f1f9 !important;
+    border: 1px solid #ddd;
+  }
+
+  .h5p-blanks .h5p-correct::after {
+    content: none;
+  }
+  
+  .h5p-blanks .h5p-correct .h5p-text-input {
+    border: unset;
+    background: #e8f1f9 !important;
+    box-shadow: unset !important;
+	color: #4462AD !important;
+  }
+
+  .h5p-question-image img{
+    max-width: 300px;
+    max-height: 300px;
+  }
+
+ .h5p-content{
+  border:none !important;
+  }
+
+
+@media screen and (min-width: 1600px){
+	.h5p-content .h5p-question-introduction{font-size:20px;}
+	.h5p-content .h5p-question-content ul li .h5p-alternative-container span.h5p-alternative-inner div{font-size:20px;}
+}

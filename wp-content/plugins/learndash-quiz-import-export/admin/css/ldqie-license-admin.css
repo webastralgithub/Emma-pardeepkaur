@@ -1,0 +1,137 @@
+/* =========================================================
+   LearnDash Quiz Import/Export — License Tab Styles
+   ========================================================= */
+
+#ldqie-license-message {
+    margin: 20px 0;
+    padding: 15px 20px;
+    border-left: 4px solid #074b79;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    border-radius: 4px;
+}
+
+#ldqie-license-message.success,
+#ldqie-license-message.error,
+#ldqie-license-message.info {
+    border-left-color: #074b79;
+}
+
+#ldqie-license-message .ldqie-info-icon {
+    font-size: 24px;
+    width: 24px;
+    height: 24px;
+    margin-right: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #074b79;
+    flex-shrink: 0;
+}
+
+#ldqie-license-message .ldqie-info-content p {
+    margin: 0 0 6px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #074b79;
+}
+
+#ldqie-license-message .ldqie-info-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* License heading */
+.wn-ldqie-license-form .ldqie-license-heading {
+    margin-top: 0;
+    font-size: 22px;
+    color: #074b79;
+    font-weight: 600;
+}
+
+/* License input row */
+.wn-license-field-wrap {
+    margin: 20px 0;
+}
+
+.wn-license-field-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 400;
+    color: #3c434a;
+    margin-bottom: 8px;
+}
+
+.wn-license-input-row {
+    display: flex;
+    align-items: center;
+    gap: 0;
+}
+
+.wn-license-input-row input.regular-text {
+    flex: 0 0 auto;
+    width: 350px;
+    max-width: 100%;
+}
+
+/* Readonly (active) field styling */
+#wn-ldqie-license-key-field.readonly-field {
+    background-color: #f0f0f1;
+    border-color: #dcdcde;
+    color: #50575e;
+    cursor: not-allowed;
+}
+
+/* Activated checkmark icon */
+.wn-license-activated-icon {
+    color: #074b79;
+    margin-left: 8px;
+    vertical-align: middle;
+    font-size: 20px;
+    display: inline-flex;
+    align-items: center;
+}
+
+
+/* =========================================================
+   Activate / Deactivate button — brand blue
+   ========================================================= */
+.wn-ldqie-license-form .submit input.button-primary[name="wn_ldqie_license_activate"],
+.wn-ldqie-license-form .submit input.button-primary[name="wn_ldqie_license_activate"]:focus,
+.wn-ldqie-license-form .submit input.button-primary[name="wn_ldqie_license_activate"]:active,
+.wn-ldqie-license-form .submit input.button-secondary[name="wn_ldqie_license_deactivate"],
+.wn-ldqie-license-form .submit input.button-secondary[name="wn_ldqie_license_deactivate"]:focus,
+.wn-ldqie-license-form .submit input.button-secondary[name="wn_ldqie_license_deactivate"]:active {
+    background:    #074b79 !important;
+    color:         #ffffff !important;
+    border-color:  #074b79 !important;
+    box-shadow:    none !important;
+    text-shadow:   none !important;
+    transform:     none !important;
+    transition:    opacity 0.2s ease !important;
+    opacity:       1 !important;
+    outline:       none !important;
+}
+
+.wn-ldqie-license-form .submit input.button-primary[name="wn_ldqie_license_activate"]:hover:not(:disabled),
+.wn-ldqie-license-form .submit input.button-secondary[name="wn_ldqie_license_deactivate"]:hover:not(:disabled) {
+    background:   #074b79 !important;
+    color:        #ffffff !important;
+    border-color: #074b79 !important;
+    opacity:      0.85 !important;
+    cursor:       pointer !important;
+}
+
+.wn-ldqie-license-form .submit input.button-primary[name="wn_ldqie_license_activate"]:disabled,
+.wn-ldqie-license-form .submit input.button-primary[name="wn_ldqie_license_activate"]:disabled:hover,
+.wn-ldqie-license-form .submit input.button-secondary[name="wn_ldqie_license_deactivate"]:disabled,
+.wn-ldqie-license-form .submit input.button-secondary[name="wn_ldqie_license_deactivate"]:disabled:hover {
+    background:   #074b79 !important;
+    color:        #ffffff !important;
+    border-color: #074b79 !important;
+    opacity:      0.6 !important;
+    cursor:       not-allowed !important;
+    box-shadow:   none !important;
+    text-shadow:  none !important;
+}
